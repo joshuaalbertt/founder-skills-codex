@@ -1,0 +1,6 @@
+interface:
+  display_name: "Founder Offer"
+  short_description: "Turn customer problems into a testable offer"
+  default_prompt: "Use $founder-offer to refine my offer around the strongest buyer objection and suggest a way to test it."
+policy:
+  allow_implicit_invocation: false

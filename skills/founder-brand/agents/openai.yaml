@@ -1,0 +1,6 @@
+interface:
+  display_name: "Founder Brand"
+  short_description: "Define a brand promise, voice, and visual direction"
+  default_prompt: "Use $founder-brand to develop a brand identity for my audience and outline checks for the name and visuals."
+policy:
+  allow_implicit_invocation: false

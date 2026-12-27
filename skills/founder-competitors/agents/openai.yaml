@@ -1,0 +1,6 @@
+interface:
+  display_name: "Founder Competitors"
+  short_description: "Compare competitors, substitutes, and market gaps"
+  default_prompt: "Use $founder-competitors to compare public alternatives for my target buyers and show where the evidence suggests a gap."
+policy:
+  allow_implicit_invocation: false

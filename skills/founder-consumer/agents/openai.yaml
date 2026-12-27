@@ -1,0 +1,6 @@
+interface:
+  display_name: "Founder Consumer"
+  short_description: "Explore buyer objections with a synthetic panel"
+  default_prompt: "Use $founder-consumer to help me design a synthetic buyer panel and ask for approval before running it."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Founder CFO"
+  short_description: "Model unit economics, break-even volume, and cash needs"
+  default_prompt: "Use $founder-cfo to use my costs, price, and sales assumptions to estimate break-even volume and startup cash needs."
+policy:
+  allow_implicit_invocation: false

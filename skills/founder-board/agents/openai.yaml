@@ -1,0 +1,6 @@
+interface:
+  display_name: "Founder Board"
+  short_description: "Challenge a business idea and identify risks to test"
+  default_prompt: "Use $founder-board to review my idea, challenge its assumptions, and suggest a test for the biggest risk."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ask-Josh"
+  short_description: "Choose the next step for an idea or existing business"
+  default_prompt: "Use $ask-josh to help me decide what to do next and what evidence I need."
+policy:
+  allow_implicit_invocation: false

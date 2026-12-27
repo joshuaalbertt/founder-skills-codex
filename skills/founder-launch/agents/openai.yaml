@@ -1,0 +1,6 @@
+interface:
+  display_name: "Founder Launch"
+  short_description: "Plan a demand test and a launch timeline"
+  default_prompt: "Use $founder-launch to design a low-cost demand test and set criteria for deciding whether to launch."
+policy:
+  allow_implicit_invocation: false

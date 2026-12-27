@@ -1,0 +1,6 @@
+interface:
+  display_name: "Founder Marketing"
+  short_description: "Test positioning and customer acquisition channels"
+  default_prompt: "Use $founder-marketing to suggest a positioning strategy and a measurable channel experiment within my budget."
+policy:
+  allow_implicit_invocation: false

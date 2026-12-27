@@ -1,0 +1,6 @@
+interface:
+  display_name: "Founder Pricing"
+  short_description: "Estimate price sensitivity and choose prices to test"
+  default_prompt: "Use $founder-pricing to analyze my selected survey or panel results and suggest prices to test against my costs."
+policy:
+  allow_implicit_invocation: false

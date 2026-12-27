@@ -1,0 +1,6 @@
+interface:
+  display_name: "Founder Operations"
+  short_description: "Plan staffing, suppliers, and delivery workflows"
+  default_prompt: "Use $founder-ops to map how we deliver the offer and identify capacity limits and operational risks."
+policy:
+  allow_implicit_invocation: false

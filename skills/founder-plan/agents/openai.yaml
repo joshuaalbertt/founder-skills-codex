@@ -1,0 +1,6 @@
+interface:
+  display_name: "Founder Plan"
+  short_description: "Compile a business plan and flag gaps in the evidence"
+  default_prompt: "Use $founder-plan to compile a plan from my selected files and flag missing evidence and stale financial assumptions."
+policy:
+  allow_implicit_invocation: false
